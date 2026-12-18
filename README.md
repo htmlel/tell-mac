@@ -19,15 +19,20 @@ came in. Tell is a small app that keeps that page open on its own.
 - **Its own window and Dock icon.** Closing the window only hides it, so
   texts keep arriving. Click the Dock icon to bring it back.
 - **Mac notifications** for new messages. Click one to jump to that
-  conversation.
+  conversation, or use **Reply** on it to answer without opening Tell.
 - **Dock badge** counting the messages that came in while you were in
-  another app.
+  another app, and **New Conversation** in the Dock icon's menu (also ⌘N).
 - **Login codes copied for you.** When a text has a sign-in code
   ("Your code is 123456"), the digits go straight to the clipboard and the
-  notification says so. Just paste.
+  notification says so. Just paste. Or turn that off and use the
+  notification's **Copy Code** button.
+- **Settings** (⌘,): notification sound, Dock badge and bounce, where
+  files are saved, keep the window on top, hide scroll bars.
+- **Zoom** the page with ⌘= and ⌘−, ⌘0 for the normal size.
 - **Links open in your browser**, not inside Tell.
 - **Attachments**: send files with the paperclip; pictures you save go to
-  Downloads, without overwriting a file of the same name.
+  Downloads (or the folder you pick), without overwriting a file of the
+  same name.
 
 ## What you need
 
@@ -55,6 +60,9 @@ came in. Tell is a small app that keeps that page open on its own.
 - A code is only copied when the text also says what it is (code, OTP,
   PIN, passcode, verification…), so prices and phone numbers are left
   alone.
+- A reply from a notification is only sent when Tell is sure the open
+  chat is the sender's. If it isn't sure, it types the reply in the chat
+  and asks you to press Return.
 - If the page gets stuck, **View > Reload** (⌘R).
 - No notifications? Check **System Settings > Notifications > Tell**.
 - Tell talks only to Google's Messages page. Your sign-in is kept by macOS
