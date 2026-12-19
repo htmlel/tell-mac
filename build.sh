@@ -19,7 +19,8 @@ ID=$(security find-identity -v -p codesigning | awk '/Apple Development/ {print 
 codesign --force -s "${ID:--}" "$APP"
 "$APP/Contents/MacOS/Tell" --selftest
 
-rm -rf "/Applications/Tell.app" && ditto "$APP" "/Applications/Tell.app"
+# Copied next to it first and swapped in, so the taskbar never catches a half-copied app (it showed a blank icon)
+rm -rf "/Applications/.Tell.new" && ditto "$APP" "/Applications/.Tell.new" && rm -rf "/Applications/Tell.app" && mv "/Applications/.Tell.new" "/Applications/Tell.app"
 # Two copies share one bundle id: forget the build copy, so the Dock, Spotlight and launchers open the installed one
 LS=/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister
 "$LS" -u "$PWD/$APP" 2>/dev/null || true; "$LS" -f "/Applications/Tell.app"
